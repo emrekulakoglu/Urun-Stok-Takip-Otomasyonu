@@ -4,24 +4,24 @@
 
 Nesne yönelimli programlama (OOP) ve ilişkisel veritabanı mimarisi (T-SQL) pratikleri temel alınarak modüler bir yapıda tasarlanmıştır.
 
-## 🚀 Özellikler
+## Özellikler
 - **Ürün Yönetimi:** Ürün ekleme, silme, güncelleme ve anlık listeleme (CRUD işlemleri).
 - **Veritabanı Entegrasyonu:** T-SQL sorguları ile dinamik veri senkronizasyonu.
 - **Kullanıcı Doğrulaması:** Veritabanı bağlantılı güvenli giriş ekranı.
 
-## 🛠️ Teknolojiler
+## Teknolojiler
 - **Dil & Platform:** C#, .NET WinForms
 - **Veritabanı:** MS SQL Server
 - **IDE & Araçlar:** Visual Studio, Git
 
-## ⚙️ Kurulum ve Çalıştırma
+## Kurulum ve Çalıştırma
 Projeyi yerel ortamınızda test etmek için:
 1. Depoyu bilgisayarınıza klonlayın.
 2. Ana dizindeki **`Stok Takip.sln`** dosyasına tıklayarak projeyi Visual Studio'da açın.
 3. `Veritabani.cs` veya ilgili bağlantı dosyası içerisindeki bağlantı dizesini (`ConnectionString`) kendi yerel SQL Server adınıza göre düzenleyin.
 4. `Start` butonuna basarak uygulamayı derleyip çalıştırın.
 
-## 📸 Ekran Görüntüleri
+## Ekran Görüntüleri
 **1. Kullanıcı Doğrulama ve Giriş Ekranı**
 
 <img width="961" height="570" alt="image" src="https://github.com/user-attachments/assets/cf709be4-ff85-4d19-bcd2-1c834dae6637" />
